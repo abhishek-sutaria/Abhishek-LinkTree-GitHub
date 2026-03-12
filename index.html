@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abhishek Manoj Sutaria | Links</title>
+    <meta name="description" content="Abhishek Manoj Sutaria - Data Scientist | Data Engineer | AI/ML Engineer">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --navy: #2B3A67;
+            --navy-dark: #1E2A4A;
+            --gold: #C5A55A;
+            --gold-light: #D4B86A;
+            --beige: #D4C5A0;
+            --beige-light: #E8DCBF;
+            --cream: #F0E8D5;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--cream);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            padding: 2rem 1rem;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        /* Decorative paint splatter SVGs */
+        body::before,
+        body::after {
+            content: '';
+            position: fixed;
+            border-radius: 50%;
+            z-index: 0;
+            opacity: 0.06;
+            background: var(--navy);
+        }
+
+        body::before {
+            width: 300px;
+            height: 300px;
+            top: -80px;
+            left: -80px;
+            border-radius: 60% 40% 70% 30% / 50% 60% 40% 50%;
+        }
+
+        body::after {
+            width: 250px;
+            height: 250px;
+            bottom: -60px;
+            right: -60px;
+            border-radius: 40% 60% 30% 70% / 60% 40% 50% 50%;
+        }
+
+        .container {
+            max-width: 440px;
+            width: 100%;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Profile Card */
+        .profile-card {
+            background: var(--navy);
+            border-radius: 24px;
+            padding: 2.5rem 2rem 2rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 8px 32px rgba(43, 58, 103, 0.25);
+        }
+
+        /* Decorative splatter on the card */
+        .profile-card::before {
+            content: '';
+            position: absolute;
+            width: 180px;
+            height: 180px;
+            background: rgba(197, 165, 90, 0.08);
+            border-radius: 60% 40% 70% 30% / 50% 60% 40% 50%;
+            top: -40px;
+            right: -40px;
+        }
+
+        .profile-card::after {
+            content: '';
+            position: absolute;
+            width: 120px;
+            height: 120px;
+            background: rgba(197, 165, 90, 0.06);
+            border-radius: 40% 60% 30% 70% / 60% 40% 50% 50%;
+            bottom: -30px;
+            left: -20px;
+        }
+
+        .photo-wrapper {
+            width: 130px;
+            height: 130px;
+            margin: 0 auto 1.25rem;
+            border-radius: 50%;
+            border: 3px solid var(--gold);
+            overflow: hidden;
+            position: relative;
+            z-index: 1;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .photo-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center 15%;
+        }
+
+        .profile-name {
+            font-family: 'Playfair Display', serif;
+            font-weight: 900;
+            font-size: 1.65rem;
+            color: var(--beige-light);
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            margin-bottom: 0.5rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .profile-tagline {
+            font-size: 0.8rem;
+            color: var(--gold);
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 0.4rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .profile-subtitle {
+            font-size: 0.85rem;
+            color: var(--beige);
+            opacity: 0.8;
+            line-height: 1.5;
+            position: relative;
+            z-index: 1;
+            max-width: 320px;
+            margin: 0 auto;
+        }
+
+        .divider {
+            width: 50px;
+            height: 2px;
+            background: var(--gold);
+            margin: 1rem auto;
+            border-radius: 2px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .profile-quote {
+            font-size: 0.78rem;
+            color: var(--beige);
+            opacity: 0.65;
+            font-style: italic;
+            position: relative;
+            z-index: 1;
+            line-height: 1.5;
+            padding: 0 1rem;
+        }
+
+        /* Links Section */
+        .links-section {
+            margin-top: 1.5rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+
+        .link-button {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding: 1rem 1.25rem;
+            background: white;
+            border: 2px solid var(--beige);
+            border-radius: 14px;
+            text-decoration: none;
+            color: var(--navy);
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: all 0.25s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .link-button::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: var(--navy);
+            transform: translateX(-101%);
+            transition: transform 0.3s ease;
+            z-index: 0;
+        }
+
+        .link-button:hover::before {
+            transform: translateX(0);
+        }
+
+        .link-button:hover {
+            border-color: var(--navy);
+            color: var(--beige-light);
+            box-shadow: 0 4px 16px rgba(43, 58, 103, 0.2);
+            transform: translateY(-2px);
+        }
+
+        .link-button:hover .link-icon {
+            color: var(--gold);
+        }
+
+        .link-button:hover .link-text {
+            color: var(--beige-light);
+        }
+
+        .link-button:hover .link-arrow {
+            color: var(--gold);
+        }
+
+        .link-icon {
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--navy);
+            border-radius: 10px;
+            flex-shrink: 0;
+            position: relative;
+            z-index: 1;
+            transition: all 0.25s ease;
+        }
+
+        .link-button:hover .link-icon {
+            background: rgba(197, 165, 90, 0.15);
+        }
+
+        .link-icon svg {
+            width: 20px;
+            height: 20px;
+            fill: var(--gold);
+        }
+
+        .link-text {
+            flex: 1;
+            position: relative;
+            z-index: 1;
+            transition: color 0.25s ease;
+        }
+
+        .link-label {
+            display: block;
+            font-size: 0.95rem;
+            font-weight: 600;
+        }
+
+        .link-desc {
+            display: block;
+            font-size: 0.72rem;
+            color: var(--navy);
+            opacity: 0.5;
+            font-weight: 400;
+            margin-top: 2px;
+            transition: all 0.25s ease;
+        }
+
+        .link-button:hover .link-desc {
+            color: var(--beige);
+            opacity: 0.6;
+        }
+
+        .link-arrow {
+            position: relative;
+            z-index: 1;
+            opacity: 0.3;
+            transition: all 0.25s ease;
+        }
+
+        .link-button:hover .link-arrow {
+            opacity: 1;
+            transform: translateX(3px);
+        }
+
+        .link-arrow svg {
+            width: 16px;
+            height: 16px;
+            fill: currentColor;
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            margin-top: 2rem;
+            padding: 1rem;
+        }
+
+        .footer-text {
+            font-size: 0.7rem;
+            color: var(--navy);
+            opacity: 0.3;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .profile-card {
+            animation: fadeInUp 0.6s ease;
+        }
+
+        .link-button:nth-child(1) { animation: fadeInUp 0.6s ease 0.1s both; }
+        .link-button:nth-child(2) { animation: fadeInUp 0.6s ease 0.15s both; }
+        .link-button:nth-child(3) { animation: fadeInUp 0.6s ease 0.2s both; }
+        .link-button:nth-child(4) { animation: fadeInUp 0.6s ease 0.25s both; }
+        .link-button:nth-child(5) { animation: fadeInUp 0.6s ease 0.3s both; }
+        .link-button:nth-child(6) { animation: fadeInUp 0.6s ease 0.35s both; }
+
+        /* Active states for touch devices */
+        @media (hover: none) {
+            .link-button:active::before {
+                transform: translateX(0);
+            }
+            .link-button:active {
+                border-color: var(--navy);
+                color: var(--beige-light);
+                transform: translateY(-2px);
+            }
+            .link-button:active .link-icon {
+                background: rgba(197, 165, 90, 0.15);
+                color: var(--gold);
+            }
+            .link-button:active .link-text { color: var(--beige-light); }
+            .link-button:active .link-desc { color: var(--beige); opacity: 0.6; }
+            .link-button:active .link-arrow { opacity: 1; color: var(--gold); }
+        }
+
+        @media (max-width: 480px) {
+            body { padding: 1rem 0.75rem; }
+            .profile-card { padding: 2rem 1.5rem 1.5rem; }
+            .profile-name { font-size: 1.4rem; }
+            .photo-wrapper { width: 110px; height: 110px; }
+            .link-button { padding: 0.85rem 1rem; }
+            .link-icon { width: 36px; height: 36px; }
+            .link-icon svg { width: 18px; height: 18px; }
+        }
+
+        @media (max-width: 360px) {
+            .profile-name { font-size: 1.2rem; letter-spacing: 1px; }
+            .profile-tagline { font-size: 0.7rem; }
+            .link-label { font-size: 0.88rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Profile Card -->
+        <div class="profile-card">
+            <div class="photo-wrapper">
+                <img src="AbhishekProfilePic.png" alt="Abhishek Manoj Sutaria">
+            </div>
+            <h1 class="profile-name">Abhishek Manoj Sutaria</h1>
+            <p class="profile-tagline">Data Scientist | Data Engineer | AI/ML Engineer</p>
+            <p class="profile-subtitle">MS in Data Science &middot; Indiana University Bloomington</p>
+            <div class="divider"></div>
+            <p class="profile-quote">"Architecting scalable data infrastructure and robust MLOps to power agentic workflows"</p>
+        </div>
+
+        <!-- Links -->
+        <div class="links-section">
+            <!-- Portfolio -->
+            <a href="https://abhishek-sutaria-portfolio.vercel.app/" target="_blank" rel="noopener" class="link-button">
+                <div class="link-icon">
+                    <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+                </div>
+                <div class="link-text">
+                    <span class="link-label">Portfolio</span>
+                    <span class="link-desc">View my projects & work</span>
+                </div>
+                <span class="link-arrow"><svg viewBox="0 0 24 24"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg></span>
+            </a>
+
+            <!-- Resume -->
+            <a href="AbhishekManojSutaria_Resume.pdf" target="_blank" rel="noopener" class="link-button">
+                <div class="link-icon">
+                    <svg viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></svg>
+                </div>
+                <div class="link-text">
+                    <span class="link-label">Resume</span>
+                    <span class="link-desc">Download my resume</span>
+                </div>
+                <span class="link-arrow"><svg viewBox="0 0 24 24"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg></span>
+            </a>
+
+            <!-- LinkedIn -->
+            <a href="https://www.linkedin.com/in/abhishek-sutaria/" target="_blank" rel="noopener" class="link-button">
+                <div class="link-icon">
+                    <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+                </div>
+                <div class="link-text">
+                    <span class="link-label">LinkedIn</span>
+                    <span class="link-desc">Connect with me</span>
+                </div>
+                <span class="link-arrow"><svg viewBox="0 0 24 24"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg></span>
+            </a>
+
+            <!-- GitHub -->
+            <a href="https://github.com/abhishek-sutaria" target="_blank" rel="noopener" class="link-button">
+                <div class="link-icon">
+                    <svg viewBox="0 0 24 24"><path d="M12 1.27a11 11 0 00-3.48 21.46c.55.09.73-.28.73-.55v-1.84c-3.03.64-3.67-1.46-3.67-1.46-.55-1.29-1.28-1.65-1.28-1.65-.92-.65.1-.65.1-.65 1.1 0 1.73 1.1 1.73 1.1.92 1.65 2.57 1.2 3.21.92a2.16 2.16 0 01.64-1.47c-2.47-.27-5.04-1.19-5.04-5.5 0-1.1.46-2.1 1.2-2.84a3.76 3.76 0 010-2.93s.91-.28 3.11 1.1c1.8-.49 3.7-.49 5.5 0 2.1-1.38 3.02-1.1 3.02-1.1a3.76 3.76 0 010 2.93c.74.74 1.2 1.74 1.2 2.84 0 4.31-2.58 5.23-5.06 5.5.45.37.82.92.82 2.02v3.03c0 .27.18.64.73.55A11 11 0 0012 1.27"/></svg>
+                </div>
+                <div class="link-text">
+                    <span class="link-label">GitHub</span>
+                    <span class="link-desc">Explore my repositories</span>
+                </div>
+                <span class="link-arrow"><svg viewBox="0 0 24 24"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg></span>
+            </a>
+
+            <!-- Email -->
+            <a href="mailto:abhishek.sutaria@gmail.com" class="link-button">
+                <div class="link-icon">
+                    <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                </div>
+                <div class="link-text">
+                    <span class="link-label">Email</span>
+                    <span class="link-desc">abhishek.sutaria@gmail.com</span>
+                </div>
+                <span class="link-arrow"><svg viewBox="0 0 24 24"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg></span>
+            </a>
+
+            <!-- Phone -->
+            <a href="tel:+19303337194" class="link-button">
+                <div class="link-icon">
+                    <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                </div>
+                <div class="link-text">
+                    <span class="link-label">Phone</span>
+                    <span class="link-desc">+1 930-333-7194</span>
+                </div>
+                <span class="link-arrow"><svg viewBox="0 0 24 24"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg></span>
+            </a>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p class="footer-text">Abhishek Manoj Sutaria &copy; 2026</p>
+        </div>
+    </div>
+</body>
+</html>
